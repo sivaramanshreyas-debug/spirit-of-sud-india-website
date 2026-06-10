@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spiriti del Sud India — Viaggi su misura nel Sud dell'India</title>
+<meta name="description" content="Viaggi su misura nel Sud dell'India per viaggiatori italiani. Kerala, Tamil Nadu, Karnataka — raccontati in italiano.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Albert+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0E3A2D;
+  --green-deep:#092A20;
+  --cream:#FBF7EE;
+  --cream-dim:#F3ECDC;
+  --gold:#C49A3A;
+  --gold-soft:#D9BC77;
+  --magenta:#8E2C5B;
+  --ink:#1E2B26;
+  --ink-soft:#54635C;
+  --display:'Marcellus',serif;
+  --body:'Albert Sans',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.15}
+
+/* ---------- NAV ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(14,58,45,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(196,154,58,.25)}
+.nav-inner{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none}
+.brand svg{flex-shrink:0}
+.brand-name{font-family:var(--display);font-size:1.05rem;letter-spacing:.06em}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--cream-dim);text-decoration:none;font-size:.85rem;letter-spacing:.04em;transition:color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--gold-soft)}
+.lang-toggle{display:flex;border:1px solid var(--gold);border-radius:999px;overflow:hidden}
+.lang-toggle button{background:transparent;border:none;color:var(--cream-dim);font-family:var(--body);font-size:.78rem;font-weight:600;letter-spacing:.08em;padding:6px 13px;cursor:pointer;transition:background .2s,color .2s}
+.lang-toggle button.active{background:var(--gold);color:var(--green-deep)}
+.lang-toggle button:focus-visible{outline:2px solid var(--gold-soft);outline-offset:-2px}
+@media(max-width:760px){.nav-links a{display:none}}
+
+/* ---------- HERO ---------- */
+header{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 20px 70px;position:relative;color:var(--cream);
+  background:
+    radial-gradient(ellipse 80% 55% at 50% 115%, rgba(196,154,58,.28), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 15% -10%, rgba(142,44,91,.20), transparent 65%),
+    linear-gradient(175deg, var(--green-deep) 0%, var(--green) 55%, #11452F 100%);}
+.kolam-mark{margin-bottom:28px;opacity:.95}
+.eyebrow{font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:18px}
+header h1{font-size:clamp(2.2rem,5.6vw,4rem);max-width:17ch;margin:0 auto 20px;color:var(--cream)}
+.hero-sub{max-width:54ch;margin:0 auto 38px;color:var(--cream-dim);font-size:clamp(1rem,1.6vw,1.13rem)}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.92rem;letter-spacing:.03em;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:focus-visible{outline:3px solid var(--gold-soft);outline-offset:2px}
+.btn-gold{background:var(--gold);color:var(--green-deep)}
+.btn-gold:hover{background:var(--gold-soft);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.btn-ghost{border:1px solid rgba(251,247,238,.5);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold-soft);color:var(--gold-soft);transform:translateY(-2px)}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--cream-dim);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* ---------- KOLAM DIVIDER ---------- */
+.kolam-divider{display:flex;justify-content:center;padding:8px 0}
+.kolam-divider svg{opacity:.85}
+
+/* ---------- SECTIONS ---------- */
+section{padding:84px 20px}
+.wrap{max-width:1100px;margin:0 auto}
+.section-eyebrow{font-size:.78rem;letter-spacing:.26em;text-transform:uppercase;color:var(--magenta);margin-bottom:14px}
+.section-title{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:16px;color:var(--green)}
+.section-intro{max-width:60ch;color:var(--ink-soft);margin-bottom:48px}
+
+/* perché cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.why-card{background:#fff;border-radius:14px;padding:30px 26px;border-top:4px solid var(--gold);box-shadow:0 2px 14px rgba(14,58,45,.07);transition:transform .25s,box-shadow .25s}
+.why-card:hover{transform:translateY(-5px);box-shadow:0 12px 30px rgba(14,58,45,.13)}
+.why-card .glyph{font-size:1.9rem;margin-bottom:14px}
+.why-card h3{font-size:1.22rem;color:var(--green);margin-bottom:8px}
+.why-card .mirror{font-size:.82rem;font-style:italic;color:var(--magenta);margin-bottom:10px}
+.why-card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* come funziona — dark band */
+.dark-band{background:linear-gradient(170deg,var(--green) 0%,var(--green-deep) 100%);color:var(--cream)}
+.dark-band .section-title{color:var(--cream)}
+.dark-band .section-eyebrow{color:var(--gold-soft)}
+.dark-band .section-intro{color:var(--cream-dim)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;counter-reset:step}
+.step{position:relative;padding:30px 26px;border:1px solid rgba(196,154,58,.35);border-radius:14px;background:rgba(251,247,238,.04)}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-family:var(--display);font-size:2rem;color:var(--gold);display:block;margin-bottom:12px}
+.step h3{font-size:1.18rem;color:var(--cream);margin-bottom:8px}
+.step p{font-size:.92rem;color:var(--cream-dim)}
+
+/* itinerari */
+.itin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.itin-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(14,58,45,.08);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.itin-card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(14,58,45,.14)}
+.itin-visual{height:170px;position:relative}
+.itin-visual.kerala{background:linear-gradient(160deg,#0E3A2D 0%,#1B6A4C 55%,#3E9A6E 100%)}
+.itin-visual.tamil{background:linear-gradient(160deg,#5E1F3E 0%,#8E2C5B 55%,#C4566A 100%)}
+.itin-visual.karnataka{background:linear-gradient(160deg,#3E2A12 0%,#7A5A22 55%,#C49A3A 100%)}
+.itin-visual .tag{position:absolute;top:14px;left:14px;background:rgba(251,247,238,.92);color:var(--green-deep);font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.itin-visual .days{position:absolute;bottom:14px;right:14px;color:var(--cream);font-family:var(--display);font-size:1rem;letter-spacing:.05em}
+.itin-body{padding:26px;display:flex;flex-direction:column;flex:1;border-top:4px solid var(--gold)}
+.itin-body h3{font-size:1.35rem;color:var(--green);margin-bottom:8px}
+.itin-body .route{font-size:.8rem;letter-spacing:.06em;color:var(--magenta);margin-bottom:12px;text-transform:uppercase}
+.itin-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.itin-foot{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--cream-dim)}
+.price{font-family:var(--display);font-size:1.15rem;color:var(--green)}
+.price small{font-family:var(--body);font-size:.72rem;color:var(--ink-soft);display:block}
+.itin-foot a{font-size:.85rem;font-weight:600;color:var(--magenta);text-decoration:none}
+.itin-foot a:hover{text-decoration:underline}
+.itin-note{margin-top:26px;font-size:.82rem;color:var(--ink-soft);font-style:italic}
+
+/* trust */
+.trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.trust-item{padding:26px;border-left:3px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;box-shadow:0 2px 12px rgba(14,58,45,.06)}
+.trust-item h3{font-size:1.1rem;color:var(--green);margin-bottom:8px}
+.trust-item p{font-size:.9rem;color:var(--ink-soft)}
+
+/* form */
+.form-band{background:var(--cream-dim)}
+.form-card{background:#fff;border-radius:18px;padding:44px 36px;max-width:680px;margin:0 auto;box-shadow:0 6px 30px rgba(14,58,45,.10);border-top:5px solid var(--gold)}
+.form-card .section-title{text-align:center}
+.form-card .section-intro{text-align:center;margin-left:auto;margin-right:auto;margin-bottom:34px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.82rem;font-weight:600;letter-spacing:.04em;margin-bottom:6px;color:var(--green)}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid #DDD3BC;border-radius:10px;font-family:var(--body);font-size:.95rem;background:var(--cream);color:var(--ink);transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+.field input.invalid,.field textarea.invalid{border-color:#C0392B;background:#FFF6F4}
+.req{color:var(--magenta)}
+.field textarea{min-height:110px;resize:vertical}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.field-row{grid-template-columns:1fr}}
+.form-card .btn{width:100%;border:none;cursor:pointer;font-size:1rem;text-align:center}
+.form-msg{margin-top:14px;text-align:center;font-size:.88rem;display:none}
+.form-msg.ok{display:block;color:#1B6A4C}
+.form-msg.err{display:block;color:#A33}
+
+/* footer */
+footer{background:var(--green-deep);color:var(--cream-dim);padding:54px 20px 90px;text-align:center}
+footer .brand-name{color:var(--cream);font-size:1.2rem;display:block;margin:14px 0 6px}
+footer p{font-size:.84rem;max-width:48ch;margin:0 auto 6px}
+footer .fine{opacity:.55;font-size:.75rem;margin-top:18px}
+
+/* whatsapp sticky */
+.wa-btn{position:fixed;bottom:22px;right:22px;z-index:90;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .2s}
+.wa-btn:hover{transform:scale(1.08)}
+.wa-btn svg{width:30px;height:30px;fill:#fff}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .btn,.why-card,.itin-card,.wa-btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="Spiriti del Sud India">
+      <svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <g stroke="#C49A3A" stroke-width="1.6" fill="none">
+          <path d="M20 4 L36 20 L20 36 L4 20 Z"/>
+          <path d="M20 11 Q29 20 20 29 Q11 20 20 11 Z"/>
+        </g>
+        <circle cx="20" cy="20" r="2.2" fill="#C49A3A"/>
+        <circle cx="20" cy="4" r="1.4" fill="#D9BC77"/><circle cx="36" cy="20" r="1.4" fill="#D9BC77"/>
+        <circle cx="20" cy="36" r="1.4" fill="#D9BC77"/><circle cx="4" cy="20" r="1.4" fill="#D9BC77"/>
+      </svg>
+      <span class="brand-name">Spiriti del Sud India</span>
+    </a>
+    <div class="nav-links">
+      <a href="#perche" data-i18n="nav_why"></a>
+      <a href="#come" data-i18n="nav_how"></a>
+      <a href="#itinerari" data-i18n="nav_itin"></a>
+      <a href="#contatti" data-i18n="nav_contact"></a>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="btn-it" class="active" onclick="setLang('it')">IT</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header id="top">
+  <svg class="kolam-mark" width="74" height="74" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+    <g stroke="#C49A3A" stroke-width="1.4" fill="none">
+      <path d="M40 6 L74 40 L40 74 L6 40 Z"/>
+      <path d="M40 18 Q57 40 40 62 Q23 40 40 18 Z"/>
+      <path d="M18 40 Q40 23 62 40 Q40 57 18 40 Z"/>
+    </g>
+    <circle cx="40" cy="40" r="3" fill="#C49A3A"/>
+    <circle cx="40" cy="6" r="2" fill="#D9BC77"/><circle cx="74" cy="40" r="2" fill="#D9BC77"/>
+    <circle cx="40" cy="74" r="2" fill="#D9BC77"/><circle cx="6" cy="40" r="2" fill="#D9BC77"/>
+  </svg>
+  <div class="eyebrow" data-i18n="hero_eyebrow"></div>
+  <h1 data-i18n="hero_title"></h1>
+  <p class="hero-sub" data-i18n="hero_sub"></p>
+  <div class="cta-row">
+    <a class="btn btn-gold" href="#contatti" data-i18n="hero_cta1"></a>
+    <a class="btn btn-ghost" href="https://wa.me/0000000000" target="_blank" rel="noopener" data-i18n="hero_cta2"></a>
+  </div>
+  <div class="scroll-hint" data-i18n="hero_scroll"></div>
+</header>
+
+<!-- PERCHÉ -->
+<section id="perche">
+  <div class="wrap">
+    <div class="section-eyebrow reveal" data-i18n="why_eyebrow"></div>
+    <h2 class="section-title reveal" data-i18n="why_title"></h2>
+    <p class="section-intro reveal" data-i18n="why_intro"></p>
+    <div class="card-grid">
+      <div class="why-card reveal">
+        <div class="glyph">🛶</div>
+        <h3 data-i18n="why1_t"></h3>
+        <div class="mirror" data-i18n="why1_m"></div>
+        <p data-i18n="why1_p"></p>
+      </div>
+      <div class="why-card reveal">
+        <div class="glyph">🛕</div>
+        <h3 data-i18n="why2_t"></h3>
+        <div class="mirror" data-i18n="why2_m"></div>
+        <p data-i18n="why2_p"></p>
+      </div>
+      <div class="why-card reveal">
+        <div class="glyph">🌿</div>
+        <h3 data-i18n="why3_t"></h3>
+        <div class="mirror" data-i18n="why3_m"></div>
+        <p data-i18n="why3_p"></p>
+      </div>
+      <div class="why-card reveal">
+        <div class="glyph">🍛</div>
+        <h3 data-i18n="why4_t"></h3>
+        <div class="mirror" data-i18n="why4_m"></div>
+        <p data-i18n="why4_p"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="kolam-divider" aria-hidden="true">
+  <svg width="160" height="24" viewBox="0 0 160 24" fill="none">
+    <g fill="#C49A3A"><circle cx="20" cy="12" r="2"/><circle cx="50" cy="12" r="2"/><circle cx="80" cy="12" r="3"/><circle cx="110" cy="12" r="2"/><circle cx="140" cy="12" r="2"/></g>
+    <path d="M28 12 H42 M58 12 H72 M88 12 H102 M118 12 H132" stroke="#D9BC77" stroke-width="1"/>
+  </svg>
+</div>
+
+<!-- COME FUNZIONA -->
+<section id="come" class="dark-band">
+  <div class="wrap">
+    <div class="section-eyebrow reveal" data-i18n="how_eyebrow"></div>
+    <h2 class="section-title reveal" data-i18n="how_title"></h2>
+    <p class="section-intro reveal" data-i18n="how_intro"></p>
+    <div class="steps">
+      <div class="step reveal"><h3 data-i18n="how1_t"></h3><p data-i18n="how1_p"></p></div>
+      <div class="step reveal"><h3 data-i18n="how2_t"></h3><p data-i18n="how2_p"></p></div>
+      <div class="step reveal"><h3 data-i18n="how3_t"></h3><p data-i18n="how3_p"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ITINERARI -->
+<section id="itinerari">
+  <div class="wrap">
+    <div class="section-eyebrow reveal" data-i18n="itin_eyebrow"></div>
+    <h2 class="section-title reveal" data-i18n="itin_title"></h2>
+    <p class="section-intro reveal" data-i18n="itin_intro"></p>
+    <div class="itin-grid">
+      <div class="itin-card reveal">
+        <div class="itin-visual kerala">
+          <span class="tag">Kerala</span>
+          <span class="days" data-i18n="itin1_days"></span>
+        </div>
+        <div class="itin-body">
+          <h3>Kerala Classica</h3>
+          <div class="route" data-i18n="itin1_route"></div>
+          <p data-i18n="itin1_p"></p>
+          <div class="itin-foot">
+            <div class="price">€1.450 <small data-i18n="price_pp"></small></div>
+            <a href="#contatti" data-i18n="itin_cta"></a>
+          </div>
+        </div>
+      </div>
+      <div class="itin-card reveal">
+        <div class="itin-visual tamil">
+          <span class="tag">Tamil Nadu</span>
+          <span class="days" data-i18n="itin2_days"></span>
+        </div>
+        <div class="itin-body">
+          <h3>Tempio e Spezie</h3>
+          <div class="route" data-i18n="itin2_route"></div>
+          <p data-i18n="itin2_p"></p>
+          <div class="itin-foot">
+            <div class="price">€1.250 <small data-i18n="price_pp"></small></div>
+            <a href="#contatti" data-i18n="itin_cta"></a>
+          </div>
+        </div>
+      </div>
+      <div class="itin-card reveal">
+        <div class="itin-visual karnataka">
+          <span class="tag">Karnataka</span>
+          <span class="days" data-i18n="itin3_days"></span>
+        </div>
+        <div class="itin-body">
+          <h3>Costa e Caffè</h3>
+          <div class="route" data-i18n="itin3_route"></div>
+          <p data-i18n="itin3_p"></p>
+          <div class="itin-foot">
+            <div class="price">€1.350 <small data-i18n="price_pp"></small></div>
+            <a href="#contatti" data-i18n="itin_cta"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="itin-note reveal" data-i18n="itin_note"></p>
+  </div>
+</section>
+
+<div class="kolam-divider" aria-hidden="true">
+  <svg width="160" height="24" viewBox="0 0 160 24" fill="none">
+    <g fill="#C49A3A"><circle cx="20" cy="12" r="2"/><circle cx="50" cy="12" r="2"/><circle cx="80" cy="12" r="3"/><circle cx="110" cy="12" r="2"/><circle cx="140" cy="12" r="2"/></g>
+    <path d="M28 12 H42 M58 12 H72 M88 12 H102 M118 12 H132" stroke="#D9BC77" stroke-width="1"/>
+  </svg>
+</div>
+
+<!-- TRUST -->
+<section id="fiducia">
+  <div class="wrap">
+    <div class="section-eyebrow reveal" data-i18n="trust_eyebrow"></div>
+    <h2 class="section-title reveal" data-i18n="trust_title"></h2>
+    <div class="trust-grid" style="margin-top:40px">
+      <div class="trust-item reveal"><h3 data-i18n="trust1_t"></h3><p data-i18n="trust1_p"></p></div>
+      <div class="trust-item reveal"><h3 data-i18n="trust2_t"></h3><p data-i18n="trust2_p"></p></div>
+      <div class="trust-item reveal"><h3 data-i18n="trust3_t"></h3><p data-i18n="trust3_p"></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="contatti" class="form-band">
+  <div class="wrap">
+    <div class="form-card reveal">
+      <h2 class="section-title" data-i18n="form_title"></h2>
+      <p class="section-intro" data-i18n="form_intro"></p>
+      <div class="field">
+        <label for="f-name" data-i18n="f_name"></label>
+        <input id="f-name" type="text" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-email" data-i18n="f_email"></label>
+          <input id="f-email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="f-wa" data-i18n="f_wa"></label>
+          <input id="f-wa" type="tel" required>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="f-month" data-i18n="f_month"></label>
+          <select id="f-month"></select>
+        </div>
+        <div class="field">
+          <label for="f-people" data-i18n="f_people"></label>
+          <select id="f-people">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option data-i18n-opt="f_people_5"></option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-style" data-i18n="f_style"></label>
+        <select id="f-style"></select>
+      </div>
+      <div class="field">
+        <label for="f-dream" data-i18n="f_dream"></label>
+        <textarea id="f-dream" data-i18n-ph="f_dream_ph" required></textarea>
+      </div>
+      <button class="btn btn-gold" onclick="submitForm()" data-i18n="f_submit"></button>
+      <p id="form-msg" class="form-msg"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <svg width="38" height="38" viewBox="0 0 40 40" fill="none" aria-hidden="true" style="margin:0 auto">
+    <g stroke="#C49A3A" stroke-width="1.6" fill="none">
+      <path d="M20 4 L36 20 L20 36 L4 20 Z"/>
+      <path d="M20 11 Q29 20 20 29 Q11 20 20 11 Z"/>
+    </g>
+    <circle cx="20" cy="20" r="2.2" fill="#C49A3A"/>
+  </svg>
+  <span class="brand-name">Spiriti del Sud India</span>
+  <p data-i18n="foot_tag"></p>
+  <p>ciao@spiritidelsudindia.com</p>
+  <p class="fine" data-i18n="foot_fine"></p>
+</footer>
+
+<a class="wa-btn" href="https://wa.me/0000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4 29l7.3-2.3c1.9 1 4 1.6 6.2 1.6h0c6.6 0 12-5.3 12-11.9C29.5 8.3 22.6 3 16 3zm5.9 16.9c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.4-1.5-5.6-4.9-5.8-5.1-.2-.2-1.4-1.8-1.4-3.5s.9-2.5 1.2-2.8c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.3 2.8 1.7 3.2 1.9.4.2.6.2.9-.1.2-.3 1-1.2 1.3-1.6.3-.4.5-.3.9-.2.4.1 2.4 1.1 2.8 1.3.4.2.7.3.8.5.1.2.1 1-.2 1.6z"/></svg>
+</a>
+
+<script>
+const STRINGS = {
+  it: {
+    nav_why:"Perché il Sud", nav_how:"Come funziona", nav_itin:"Itinerari", nav_contact:"Contatti",
+    hero_eyebrow:"Viaggi su misura · Kerala · Tamil Nadu · Karnataka",
+    hero_title:"Il Sud dell'India, raccontato in italiano.",
+    hero_sub:"Lagune silenziose, templi vivi da duemila anni, colline di caffè e cucina che profuma di spezie. Disegniamo il tuo viaggio su misura — e parliamo la tua lingua, dall'inizio alla fine.",
+    hero_cta1:"Inizia il tuo viaggio", hero_cta2:"Scrivici su WhatsApp", hero_scroll:"Scorri",
+    why_eyebrow:"Perché il Sud dell'India",
+    why_title:"Un Sud che vi sembrerà stranamente familiare.",
+    why_intro:"L'India del Nord la conoscono tutti. Il Sud è un'altra storia: più verde, più lento, più autentico. E per chi arriva dall'Italia, pieno di echi di casa.",
+    why1_t:"Le backwaters del Kerala", why1_m:"Come una Venezia tropicale, senza folla.",
+    why1_p:"Una rete di lagune e canali da navigare in houseboat, tra palme, risaie e villaggi sull'acqua.",
+    why2_t:"Templi viventi", why2_m:"Una Pompei che non ha mai smesso di vivere.",
+    why2_p:"I templi del Tamil Nadu hanno duemila anni e sono ancora pieni di fiori, musica e preghiere ogni giorno.",
+    why3_t:"Ayurveda autentica", why3_m:"Il benessere termale, ma con 5.000 anni di storia.",
+    why3_p:"Il Kerala è la culla dell'Ayurveda: massaggi, oli e ritmi lenti nei luoghi dove tutto è nato.",
+    why4_t:"La cucina del Sud", why4_m:"Una cultura del cibo che gli italiani capiscono al volo.",
+    why4_p:"Dosa croccanti, curry di cocco, pesce alla griglia e il filter coffee — l'espresso del Sud dell'India.",
+    how_eyebrow:"Come funziona",
+    how_title:"Tre passi tra te e il Sud dell'India.",
+    how_intro:"Niente pacchetti rigidi, niente call center. Solo persone che conoscono il Sud dell'India e parlano italiano.",
+    how1_t:"Raccontaci il tuo sogno", how1_p:"Compila il modulo o scrivici su WhatsApp: date, stile di viaggio, cosa non può mancare.",
+    how2_t:"Itinerario su misura", how2_p:"Entro pochi giorni ricevi una proposta dettagliata, costruita intorno a te. La perfezioniamo insieme.",
+    how3_t:"Parti senza pensieri", how3_p:"Autisti, hotel, esperienze: tutto organizzato. E un contatto italiano disponibile per tutto il viaggio.",
+    itin_eyebrow:"Itinerari di esempio",
+    itin_title:"Tre modi di incontrare il Sud.",
+    itin_intro:"Sono punti di partenza, non pacchetti chiusi. Ogni viaggio viene ridisegnato intorno a chi parte.",
+    itin1_days:"10 giorni", itin1_route:"Kochi · Munnar · Backwaters · Kovalam",
+    itin1_p:"Il grande classico: città coloniale, piantagioni di tè, una notte in houseboat e l'Ayurveda sul mare. Il primo viaggio perfetto nel Sud.",
+    itin2_days:"8 giorni", itin2_route:"Chennai · Mahabalipuram · Madurai · Chettinad",
+    itin2_p:"Per chi viaggia con gli occhi e con il palato: templi monumentali, città sacre e la leggendaria cucina speziata del Chettinad.",
+    itin3_days:"9 giorni", itin3_route:"Bengaluru · Mysore · Coorg · Gokarna",
+    itin3_p:"Il Sud che pochi conoscono: palazzi reali, colline di caffè e spiagge tranquille sull'Oceano. Per chi è già stato in India — o vuole evitarne i cliché.",
+    itin_cta:"Personalizza →", price_pp:"a persona, indicativo",
+    itin_note:"* Prezzi indicativi, voli esclusi. Ogni itinerario viene quotato su misura.",
+    trust_eyebrow:"Perché con noi",
+    trust_title:"Un ponte tra l'Italia e il Sud dell'India.",
+    trust1_t:"Parliamo italiano", trust1_p:"Dalla prima richiesta all'ultimo giorno di viaggio: niente fraintendimenti, niente inglese forzato.",
+    trust2_t:"Team locale in India", trust2_p:"Conosciamo autisti, famiglie, cuochi e guide di persona. Non rivendiamo pacchetti di altri.",
+    trust3_t:"Assistenza 24/7", trust3_p:"Un numero WhatsApp sempre attivo durante il viaggio, per qualsiasi cosa, a qualsiasi ora.",
+    form_title:"Raccontaci il tuo viaggio dei sogni.",
+    form_intro:"Rispondiamo entro 48 ore con le prime idee. Senza impegno.",
+    f_name:"Nome e cognome *", f_email:"Email *", f_wa:"WhatsApp *",
+    f_month:"Quando vorresti partire?", f_people:"In quanti siete?", f_people_5:"5 o più",
+    f_style:"Che tipo di viaggio cerchi?",
+    f_dream:"Il tuo viaggio ideale *", f_dream_ph:"Raccontaci cosa immagini: mare, templi, natura, cucina, benessere…",
+    f_submit:"Invia la richiesta",
+    f_sending:"Invio in corso…",
+    f_ok:"Grazie! Ti risponderemo entro 48 ore.",
+    f_err:"Tutti i campi contrassegnati con * sono obbligatori. Controlla anche che l'email sia valida.",
+    f_neterr:"Ops, qualcosa è andato storto. Riprova o scrivici direttamente su WhatsApp.",
+    months:["Non lo so ancora","Gennaio","Febbraio","Marzo","Aprile","Maggio","Giugno","Luglio","Agosto","Settembre","Ottobre","Novembre","Dicembre"],
+    styles:["Relax e natura","Cultura e templi","Avventura","Benessere e Ayurveda","Un po' di tutto"],
+    foot_tag:"Viaggi su misura nel Sud dell'India, pensati per chi parte dall'Italia.",
+    foot_fine:"© 2026 Spiriti del Sud India · P.IVA 00000000000"
+  },
+  en: {
+    nav_why:"Why the South", nav_how:"How it works", nav_itin:"Itineraries", nav_contact:"Contact",
+    hero_eyebrow:"Tailor-made journeys · Kerala · Tamil Nadu · Karnataka",
+    hero_title:"South India, told in your language.",
+    hero_sub:"Silent lagoons, temples alive for two thousand years, coffee hills and food fragrant with spices. We design your journey from scratch — and speak your language from start to finish.",
+    hero_cta1:"Start your journey", hero_cta2:"Message us on WhatsApp", hero_scroll:"Scroll",
+    why_eyebrow:"Why South India",
+    why_title:"A South that will feel strangely familiar.",
+    why_intro:"Everyone knows North India. The South is another story: greener, slower, more authentic. And full of echoes of home for travellers from Italy.",
+    why1_t:"The Kerala backwaters", why1_m:"Like a tropical Venice, without the crowds.",
+    why1_p:"A web of lagoons and canals to drift through by houseboat, past palms, rice paddies and villages on the water.",
+    why2_t:"Living temples", why2_m:"A Pompeii that never stopped living.",
+    why2_p:"Tamil Nadu's temples are two thousand years old and still filled with flowers, music and prayer every single day.",
+    why3_t:"Authentic Ayurveda", why3_m:"Spa culture — with 5,000 years of history.",
+    why3_p:"Kerala is the cradle of Ayurveda: massages, oils and slow rhythms in the very place where it all began.",
+    why4_t:"Southern cuisine", why4_m:"A food culture Italians understand instantly.",
+    why4_p:"Crisp dosas, coconut curries, grilled fish and filter coffee — South India's own espresso.",
+    how_eyebrow:"How it works",
+    how_title:"Three steps between you and South India.",
+    how_intro:"No rigid packages, no call centres. Just people who know South India and speak your language.",
+    how1_t:"Tell us your dream", how1_p:"Fill in the form or message us on WhatsApp: dates, travel style, what you can't miss.",
+    how2_t:"A tailor-made itinerary", how2_p:"Within a few days you receive a detailed proposal built around you. We refine it together.",
+    how3_t:"Travel worry-free", how3_p:"Drivers, hotels, experiences: everything arranged. Plus a contact available throughout your trip.",
+    itin_eyebrow:"Sample itineraries",
+    itin_title:"Three ways to meet the South.",
+    itin_intro:"These are starting points, not fixed packages. Every journey is redesigned around the traveller.",
+    itin1_days:"10 days", itin1_route:"Kochi · Munnar · Backwaters · Kovalam",
+    itin1_p:"The great classic: a colonial city, tea plantations, a night on a houseboat and Ayurveda by the sea. The perfect first journey south.",
+    itin2_days:"8 days", itin2_route:"Chennai · Mahabalipuram · Madurai · Chettinad",
+    itin2_p:"For those who travel with their eyes and their palate: monumental temples, sacred cities and the legendary spiced cuisine of Chettinad.",
+    itin3_days:"9 days", itin3_route:"Bengaluru · Mysore · Coorg · Gokarna",
+    itin3_p:"The South few people know: royal palaces, coffee hills and quiet ocean beaches. For those who've been to India before — or want to skip the clichés.",
+    itin_cta:"Customise →", price_pp:"per person, indicative",
+    itin_note:"* Indicative prices, flights excluded. Every itinerary is quoted individually.",
+    trust_eyebrow:"Why travel with us",
+    trust_title:"A bridge between Italy and South India.",
+    trust1_t:"We speak Italian", trust1_p:"From your first enquiry to the last day of travel: no misunderstandings, no forced English.",
+    trust2_t:"A local team in India", trust2_p:"We know our drivers, families, cooks and guides personally. We don't resell other people's packages.",
+    trust3_t:"24/7 support", trust3_p:"A WhatsApp number that's always on during your trip, for anything, at any hour.",
+    form_title:"Tell us about your dream journey.",
+    form_intro:"We reply within 48 hours with first ideas. No commitment.",
+    f_name:"Full name *", f_email:"Email *", f_wa:"WhatsApp *",
+    f_month:"When would you like to travel?", f_people:"How many travellers?", f_people_5:"5 or more",
+    f_style:"What kind of journey are you after?",
+    f_dream:"Your ideal journey *", f_dream_ph:"Tell us what you imagine: sea, temples, nature, food, wellness…",
+    f_submit:"Send enquiry",
+    f_sending:"Sending…",
+    f_ok:"Thank you! We'll reply within 48 hours.",
+    f_err:"All fields marked with * are required. Please also check that your email is valid.",
+    f_neterr:"Oops, something went wrong. Try again or message us directly on WhatsApp.",
+    months:["Not sure yet","January","February","March","April","May","June","July","August","September","October","November","December"],
+    styles:["Relaxation & nature","Culture & temples","Adventure","Wellness & Ayurveda","A bit of everything"],
+    foot_tag:"Tailor-made journeys in South India, designed for travellers from Italy.",
+    foot_fine:"© 2026 Spiriti del Sud India · VAT 00000000000"
+  }
+};
+
+let lang = 'it';
+
+function setLang(l){
+  lang = l;
+  document.documentElement.lang = l;
+  document.getElementById('btn-it').classList.toggle('active', l==='it');
+  document.getElementById('btn-en').classList.toggle('active', l==='en');
+  const s = STRINGS[l];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k = el.getAttribute('data-i18n');
+    if(s[k]!==undefined) el.textContent = s[k];
+  });
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-ph');
+    if(s[k]!==undefined) el.placeholder = s[k];
+  });
+  document.querySelectorAll('[data-i18n-opt]').forEach(el=>{
+    const k = el.getAttribute('data-i18n-opt');
+    if(s[k]!==undefined) el.textContent = s[k];
+  });
+  // rebuild selects (preserve selection index)
+  const monthSel = document.getElementById('f-month');
+  const mIdx = monthSel.selectedIndex;
+  monthSel.innerHTML = s.months.map(m=>`<option>${m}</option>`).join('');
+  if(mIdx>=0) monthSel.selectedIndex = mIdx;
+  const styleSel = document.getElementById('f-style');
+  const sIdx = styleSel.selectedIndex;
+  styleSel.innerHTML = s.styles.map(m=>`<option>${m}</option>`).join('');
+  if(sIdx>=0) styleSel.selectedIndex = sIdx;
+}
+
+// ⬇️ PASTE YOUR FORMSPREE ID HERE (the code after /f/ in your form's endpoint URL)
+const FORMSPREE_ID = 'mwvjqdew';
+
+async function submitForm(){
+  const name = document.getElementById('f-name');
+  const email = document.getElementById('f-email');
+  const wa = document.getElementById('f-wa');
+  const dream = document.getElementById('f-dream');
+  const msg = document.getElementById('form-msg');
+  const btn = document.querySelector('.form-card .btn');
+  msg.className = 'form-msg';
+
+  const emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim());
+  const checks = [
+    [name, name.value.trim().length > 0],
+    [email, emailOk],
+    [wa, wa.value.trim().length >= 6],
+    [dream, dream.value.trim().length > 0]
+  ];
+
+  let valid = true;
+  checks.forEach(([el, ok])=>{
+    el.classList.toggle('invalid', !ok);
+    if(!ok) valid = false;
+  });
+
+  if(!valid){
+    msg.textContent = STRINGS[lang].f_err;
+    msg.classList.add('err');
+    checks.find(([el,ok])=>!ok)[0].focus();
+    return;
+  }
+
+  btn.disabled = true;
+  btn.style.opacity = '.6';
+  btn.textContent = STRINGS[lang].f_sending;
+
+  try{
+    const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body: JSON.stringify({
+        nome: name.value.trim(),
+        email: email.value.trim(),
+        whatsapp: wa.value.trim(),
+        mese: document.getElementById('f-month').value,
+        persone: document.getElementById('f-people').value,
+        stile: document.getElementById('f-style').value,
+        sogno: dream.value.trim(),
+        lingua: lang,
+        _subject: 'Richiesta viaggio — ' + name.value.trim()
+      })
+    });
+    if(!res.ok) throw new Error('Formspree ' + res.status);
+    msg.textContent = STRINGS[lang].f_ok;
+    msg.classList.add('ok');
+    [name,email,wa,dream].forEach(el=>el.value='');
+    document.getElementById('f-month').selectedIndex = 0;
+    document.getElementById('f-people').selectedIndex = 0;
+    document.getElementById('f-style').selectedIndex = 0;
+  }catch(err){
+    msg.textContent = STRINGS[lang].f_neterr;
+    msg.classList.add('err');
+  }finally{
+    btn.disabled = false;
+    btn.style.opacity = '';
+    btn.textContent = STRINGS[lang].f_submit;
+  }
+}
+
+// clear invalid state as the user types
+['f-name','f-email','f-wa','f-dream'].forEach(id=>{
+  document.getElementById(id).addEventListener('input', e=>e.target.classList.remove('invalid'));
+});
+
+// scroll reveal
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduced && 'IntersectionObserver' in window){
+  const io = new IntersectionObserver(entries=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}else{
+  document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+}
+
+setLang('it');
+</script>
+</body>
+</html>
